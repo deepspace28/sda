@@ -96,7 +96,7 @@ sda connect ravendb --web
 | mssql           | [MS SQL](https://www.microsoft.com/en-us/sql-server/sql-server-2019) | [Docker HUB](https://hub.docker.com/_/microsoft-mssql-server)   |
 | postgres        | [Postgres](https://www.postgresql.org/)                              | [Docker HUB](https://hub.docker.com/_/postgres)                 |
 | mariadb         | [Mariadb](https://mariadb.org/)                                      | [Docker HUB](https://hub.docker.com/_/mariadb)                  |
-| mysql           | [Mariadb](https://mariadb.org/)                                      | [Docker HUB](https://hub.docker.com/_/mysql)                    |
+| mysql           | [MySQL](https://www.mysql.com/)                                      | [Docker HUB](https://hub.docker.com/_/mysql)                    |
 | mongodb         | [Mongodb](https://www.mongodb.com/)                                  | [Docker HUB](https://hub.docker.com/_/mongo)                    |
 | redis           | [Redis](https://redis.io/)                                           | [Docker HUB](https://hub.docker.com/_/redis)                    |
 | redispersistent | [Redis](https://redis.io/)                                           | [Docker HUB](https://hub.docker.com/_/redis)                    |
